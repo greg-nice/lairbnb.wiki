@@ -21,7 +21,7 @@ state  | string | not null
 country  | string | not null
 lat  | decimal | not null
 lng  | decimal | not null
-name  | string | not null
+name  | string | not null, unique
 price  | decimal | not null
 createdAt  | timestamp | not null
 updatedAt  | timestamp | not null
