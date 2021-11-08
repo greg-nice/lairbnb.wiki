@@ -5,7 +5,7 @@ Column Name  | Data Type | Details
 ------------- | ------------- | -------------
 id  | integer | not null, primary key
 username  | string | not null, unique
-email  | string | not null, indexed, unique
+email  | string | not null, unique
 hashedPassword  | string | not null
 created_at  | timestamp | not null
 updated_at  | timestamp | not null
