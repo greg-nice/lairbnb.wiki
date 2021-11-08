@@ -4,7 +4,7 @@
 
 ## 1. New account creation, log in, log out, and demo login
 * Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
+* Users can use a demo login to try the site.
 * Users can't use certain features without logging in (like posting Lairs or Reviews of Lairs).
 * Logged-in users are directed to the homepage which displays a user profile icon with a dropdown with the user's name and a logout button.
 * Logged-out users are directed to the homepage which displays links for logging in and creating a new account.
