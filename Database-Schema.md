@@ -7,6 +7,7 @@ id  | integer | not null, primary key
 username  | string | not null, unique
 email  | string | not null, unique
 hashedPassword  | string | not null
+url | string | not null
 createdAt  | timestamp | not null
 updatedAt  | timestamp | not null
 
@@ -23,6 +24,7 @@ lat  | decimal | not null
 lng  | decimal | not null
 name  | string | not null, unique
 price  | decimal | not null
+url  | string | not null
 createdAt  | timestamp | not null
 updatedAt  | timestamp | not null
 * `userId` references `Users` table
