@@ -27,9 +27,6 @@
 * Technologies used
 * Link to live site
 * Link to Wiki docs
-* Discussion of two features that show off the developer's technical abilities
-* Discussion of both challenges faced and the way the developer solved them
-* Code snippets to highlight the best code
 
 ## 8. Bonus Features
 * Logged-in users can book a Lair.
