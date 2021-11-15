@@ -1,4 +1,4 @@
-# Summary
+# Lairbnb
 
 Lairbnb is a single-page web application inspired by Airbnb built using Javascript utilizing React.js/Redux architecture with an Express backend. Lairbnb allows users to:
 
